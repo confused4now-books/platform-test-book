@@ -2,6 +2,8 @@
 # Batch 2a check: hiding a contributor removes them on the next build.
 hide:
   - Dept Coordinator Test
+  # A test identity (History v2, 18 Dec 2026): never named in the history or the credits.
+  - platform-test-reader
 # One person: "alec" is the name Alec typed on suggestion #6 (13 Oct).
 merge:
   - [Alec Gordon, alec]
