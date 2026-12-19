@@ -20,5 +20,5 @@ The real textbook is at [social-research-methods.confused4now.org](https://socia
 4. [[chapters/chapter-04|Chapter 4: Test headings]]
 5. [[chapters/chapter-05|Chapter 5: DOI test]]
 
-Each chapter has a **Suggest an edit** button under its title. Suggestions from
-this site are filed as issues on this book's own repository.
+Each page has a **Contribute** menu at the top (**Edit this page**, **Note to the
+authors**). What readers send from this site goes to this book's own repository.
