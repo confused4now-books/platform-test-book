@@ -7,7 +7,7 @@
         "edit": 0,
         "note": 1,
         "suggestion": 0,
-        "commit": 2
+        "commit": 4
       },
       "contributions": [
         {
@@ -35,6 +35,24 @@
           "date": "2026-10-15",
           "pages": [
             "chapters/chapter-02.md"
+          ]
+        },
+        {
+          "kind": "commit",
+          "ref": "0969d1a",
+          "url": "https://github.com/confused4now-books/platform-test-book/commit/0969d1a5f2232094fd6cdb64be2f009fc492f9b4",
+          "date": "2026-11-21",
+          "pages": [
+            "chapters/chapter-01.md"
+          ]
+        },
+        {
+          "kind": "commit",
+          "ref": "2cfbca1",
+          "url": "https://github.com/confused4now-books/platform-test-book/commit/2cfbca186ff667268a9ff25a557f8f72b9674da2",
+          "date": "2026-11-21",
+          "pages": [
+            "chapters/chapter-01.md"
           ]
         }
       ]
